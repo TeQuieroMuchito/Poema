@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poema para mi linda!</title>
+    <link
+      rel="icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Heart_coraz%C3%B3n.svg/250px-Heart_coraz%C3%B3n.svg.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header-principal">
+      <h1>&#10084; Una cartita para mi gordita preciosa!! &#10084;</h1>
+    </header>
+    <div class="title-card">
+      <h2 class="h2-title">
+        &#10084; Un poemita de tu inge lindo para tí, ábrelo &#10084;
+      </h2>
+    </div>
+    <div class="box-card" id="carta">
+      <h2 class="carta-cerrada">Click aquí &#128140;</h2>
+      <div class="content-card">
+        <h1>&#128140; Cartita para tí &#128140;</h1>
+        <p>
+          Entre líneas de código te encontré, como<br />
+          la función que nunca esperé. Eres mi<br />
+          variable constante, mi “if” verdadero<br />
+          en cada instante.<br /><br />
+          Tus ojos son como un loop infinito, que recorre mi alma sin fin ni
+          grito. Y en el stack de mis pensamientos, tu nombre es mi primer
+          argumento.<br /><br />
+          No eres un bug, eres mi actualización,<br />
+          el commit perfecto en mi corazón. Si el amor fuera un lenguaje de
+          programación, tú serías mi clase, mi herencia, mi función.
+        </p>
+        <h3>Atentamente - Adri &#10084;</h3>
+      </div>
+    </div>
+    <script>
+      const carta = document.getElementById("carta");
+      carta.addEventListener("click", () => {
+        carta.classList.toggle("open");
+      });
+    </script>
+  </body>
+</html>
